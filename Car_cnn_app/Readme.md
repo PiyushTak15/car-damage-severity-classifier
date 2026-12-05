@@ -2,7 +2,7 @@
 
 I built an image classifier that looks at a photo of a car and sorts it into one of four groups: **no damage, minor, moderate or severe**. The idea is a first-pass step for an insurance claims team. Clear cases could be sent to the right reviewer faster, and a person looks at anything the model is unsure about.
 
-**Live demo:** [PASTE YOUR STREAMLIT LINK HERE](https://your-app-link.streamlit.app)
+**Live demo:** https://car-damage-severity-classifier-rq.streamlit.app/
 
 On 324 photos the model had never seen, it was exactly right 67% of the time (random guessing would get 25%) and right or one level off 96% of the time. It is good at telling damaged cars from undamaged ones and weakest at the "moderate" group. This is a portfolio project, not a tool for deciding real claims.
 
