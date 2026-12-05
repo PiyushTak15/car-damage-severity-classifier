@@ -6,13 +6,18 @@ import tensorflow as tf
 from PIL import Image, ImageOps
 from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
 
-# --- Settings that must match training exactly -------------------------------
-CLASSES = ["no damage", "minor", "moderate", "severe"]   # output index 0 to 3
-IMG_SIZE = (224, 224)
-MODEL_FILE = "car_damage_model.keras"
-LOW_CONFIDENCE = 0.50   # below this, the photo goes to a person
 
-# Illustrative routing for the demo, not a real claims policy
+CLASSES = ["no damage", "minor", "moderate", "severe"]   
+IMG_SIZE = (224, 224)
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODEL_FILES = {
+    "Fine-tuned MobileNetV2": os.path.join(BASE_DIR, "finetune_color_fold0.keras"),
+    "CNN from scratch": os.path.join(BASE_DIR, "scratch_cnn_fold0.keras"),
+}
+LOW_CONFIDENCE = 0.50   
+
+
 NEXT_STEP = {
     "no damage": "No damage found. Ask the customer for a clearer photo of the damaged area.",
     "minor": "Minor damage. Fast-track to a low-priority review.",
