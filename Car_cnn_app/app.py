@@ -7,7 +7,7 @@ from PIL import Image, ImageOps
 from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
 
 
-CLASSES = ["no damage", "minor", "moderate", "severe"]   
+CLASSES = ["no damage", "minor", "moderate", "severe"]
 IMG_SIZE = (224, 224)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -15,7 +15,7 @@ MODEL_FILES = {
     "Fine-tuned MobileNetV2": os.path.join(BASE_DIR, "finetune_color_fold0.keras"),
     "CNN from scratch": os.path.join(BASE_DIR, "scratch_cnn_fold0.keras"),
 }
-LOW_CONFIDENCE = 0.50   
+LOW_CONFIDENCE = 0.50
 
 
 NEXT_STEP = {
@@ -29,50 +29,44 @@ st.set_page_config(page_title="Car damage severity", page_icon="🚗")
 
 
 @st.cache_resource
-def load_model():
-    return tf.keras.models.load_model(MODEL_FILE)
+def load_model(path):
+    return tf.keras.models.load_model(path)
 
 
-def prepare(img: Image.Image) -> np.ndarray:
-    """Same steps as training: RGB, 224x224, MobileNetV2 scaling."""
-    img = ImageOps.exif_transpose(img).convert("RGB")   
-    img = img.resize(IMG_SIZE, Image.NEAREST)           
+def prepare(img, model_name):
+    img = ImageOps.exif_transpose(img).convert("RGB")
+    img = img.resize(IMG_SIZE, Image.NEAREST)
     x = np.asarray(img, dtype="float32")[np.newaxis, ...]
+    if model_name == "CNN from scratch":
+        return x / 255.0
     return preprocess_input(x)
 
 
-def next_step(label: str, confidence: float) -> str:
+def next_step(label, confidence):
     if confidence < LOW_CONFIDENCE:
         return "The model is not sure about this photo. Send it to a person to review."
     return NEXT_STEP[label]
 
 
-# --- Sidebar -------------------------------------------------------------------
+# --- Sidebar ---
 with st.sidebar:
-    st.header("About this model")
+    st.header("About this project")
+    st.write("Two models sort car photos into four groups: no damage, minor, moderate and severe.")
     st.write(
-        "A pretrained image model (MobileNetV2), adapted to sort car photos "
-        "into four groups: no damage, minor, moderate and severe."
+        "Fine-tuned MobileNetV2: on 324 photos it had never seen, it was exactly right "
+        "67% of the time and right or one level off 96% of the time."
     )
-    st.write(
-        "On 324 photos it had never seen, it was exactly right 67% of the time "
-        "(random guessing: 25%) and right or one level off 96% of the time."
-    )
-    st.write("Moderate is the hardest group: only 40% of moderate photos were identified.")
     st.warning("Demo only. Do not use it to decide real insurance claims.")
 
-# --- Main page -----------------------------------------------------------------
+# --- Main page ---
 st.title("Car damage severity")
-st.write(
-    "Upload a photo of a car. The model estimates how damaged it looks and "
-    "suggests what a claims team could do next."
-)
+st.write("Choose a model and upload a photo of a car.")
 
-if not os.path.exists(MODEL_FILE):
-    st.error(
-        f"The model file {MODEL_FILE} was not found. "
-        "Put it in the same folder as app.py and restart the app."
-    )
+model_name = st.radio("Choose a model", list(MODEL_FILES))
+model_file = MODEL_FILES[model_name]
+
+if not os.path.exists(model_file):
+    st.error(f"The model file {model_file} was not found.")
     st.stop()
 
 uploaded = st.file_uploader("Choose a car photo", type=["jpg", "jpeg", "png"])
@@ -80,17 +74,11 @@ uploaded = st.file_uploader("Choose a car photo", type=["jpg", "jpeg", "png"])
 if uploaded is None:
     st.info("Upload a JPG or PNG photo to see a prediction.")
 else:
-    try:
-        photo = Image.open(uploaded)
-        photo.load()
-    except Exception:
-        st.error("This file could not be read as an image. Try a JPG or PNG photo.")
-        st.stop()
-
+    photo = Image.open(uploaded)
     st.image(photo, caption="Your photo", width=420)
 
     with st.spinner("Checking the photo..."):
-        probs = load_model().predict(prepare(photo), verbose=0)[0]
+        probs = load_model(model_file).predict(prepare(photo, model_name), verbose=0)[0]
 
     label = CLASSES[int(np.argmax(probs))]
     confidence = float(np.max(probs))
@@ -102,8 +90,3 @@ else:
     for name, p in zip(CLASSES, probs):
         st.write(f"{name}: {p:.1%}")
         st.progress(float(p))
-
-    st.caption(
-        "The model assumes the photo shows a car. A photo of something else "
-        "will still get a prediction."
-    )
