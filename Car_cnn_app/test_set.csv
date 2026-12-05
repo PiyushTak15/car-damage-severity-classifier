@@ -1,0 +1,325 @@
+path,label,orig_split,hash
+C:\Users\piyus\Downloads\data3a\training\02-minor\0162.JPEG,minor,training,1850aca687be235e84b2f3c3716a48b5
+C:\Users\piyus\Downloads\data3a\training\04-severe\0092.JPEG,severe,training,e5ee0a183fb9a219727f53fc725f0df8
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0122.JPEG,moderate,training,8cad8ee02c1a68edf17accf42e261cdf
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0719.jpg,no damage,training,9fea9f732fcafc0d55db665b2928778c
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (31).jpeg,moderate,training,36823666f2b0fcfafcc7f019aac0ccf8
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0558.jpg,no damage,training,5d732dd44606eb15c428901bb4a5ad76
+C:\Users\piyus\Downloads\data3a\training\04-severe\0331.JPEG,severe,training,50c7418cee5aefc23952fc36abd84df6
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0030.JPEG,minor,validation,87f55277632e2e3e265892b1fc3a83ac
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (101).jpeg,moderate,training,d9c5527826108a1fb895250f92813fe5
+C:\Users\piyus\Downloads\data3a\training\02-minor\images - 2022-12-13T213955.297.jpeg,minor,training,4b72b6475b287448e9274893b84c1b69
+C:\Users\piyus\Downloads\data3a\training\04-severe\0158.JPEG,severe,training,1750ca88c7d800713ea8a94c243971f9
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0825.JPEG,no damage,training,436feae0b50fc00b6ac16eb57cd35ad6
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0279.jpg,no damage,training,0374551ddcccf0bfae827b88c8263aee
+C:\Users\piyus\Downloads\data3a\training\02-minor\0089.JPEG,minor,training,cf5a9d0a4500f062a32e46a9167e4f5a
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0255.JPEG,moderate,training,1afd784fb205bbfb055065579db7c7c4
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (54).jpeg,moderate,training,012eb16c6b8595bba95effbb1b1cdc85
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0196.JPEG,moderate,training,7acda43c20d57bd729804a972d3a1511
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0661.jpg,no damage,training,0a656e367f516e9c4003d958c60cc3fe
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0062.JPEG,moderate,training,4e39042d3a8439b1bf4f6d4a498bf05b
+C:\Users\piyus\Downloads\data3a\training\04-severe\0250.JPEG,severe,training,5cea6ed7c1d0a2dc164b35f739605619
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0041.JPEG,moderate,validation,979750ce81caef5c4f01e5cc944a4da0
+C:\Users\piyus\Downloads\data3a\training\04-severe\0168.JPEG,severe,training,0750cea6f6d0d4c72ff96fed597ce1a9
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (73).jpeg,moderate,training,a18aa4735639be1d8a29bcec285cf26f
+C:\Users\piyus\Downloads\data3a\training\04-severe\images - 2022-12-13T215956.300.jpeg,severe,training,c08bda0db38124d6fb14b1ae090b559d
+C:\Users\piyus\Downloads\data3a\training\04-severe\0365.JPEG,severe,training,48d01d085f3ff4fd18883c764da5ba23
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0021.JPEG,minor,validation,8493958d01b334ab0d675a8f4db069b0
+C:\Users\piyus\Downloads\data3a\training\02-minor\0276.JPEG,minor,training,b67cc1e27f845bb4d9d6db6c32cf55f5
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0219.JPEG,moderate,training,7ba85979d59e3961e1a8237811862ee5
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0263.jpg,no damage,training,5aede46c94f55a946d09afff16d3d562
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0552.jpg,no damage,training,3d04ff6c3f4543c2e175fdffe5fe9cad
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0287.jpg,no damage,training,3ea9bd9744a8168f3cf39ef9b9f3c9ec
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0764.jpg,no damage,training,972f5736beec5f77c357f3c414e0ad5a
+C:\Users\piyus\Downloads\data3a\training\04-severe\0288.JPEG,severe,training,7cf589efd55328696eb70a136a0b252f
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0757.jpg,no damage,training,22005904333560098453076277785f6c
+C:\Users\piyus\Downloads\data3a\training\04-severe\0206.JPEG,severe,training,a38377e9369ecc45cc97ca0b66413aca
+C:\Users\piyus\Downloads\data3a\training\02-minor\0100.JPEG,minor,training,7f80dedce6d03b96c7a812ade17c87e5
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0031.JPEG,minor,validation,0c4d83955da4bb902185ae0e59a41596
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0084.jpeg,moderate,training,44fc208e2a1545b881d55493fb97b93a
+C:\Users\piyus\Downloads\data3a\training\04-severe\images - 2022-12-13T215957.415.jpeg,severe,training,6e300bbd8441ec8728e830ebf4d89cb2
+C:\Users\piyus\Downloads\data3a\training\02-minor\download (22).jpeg,minor,training,8d5f47621d369a24370ddcbd9ef9547f
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (75).jpeg,moderate,training,cb836eec624a1c7ba85041ddb740fd17
+C:\Users\piyus\Downloads\data3a\training\04-severe\images (36).jpeg,severe,training,54a05cdb0f9760ccc939489e5c7e68a5
+C:\Users\piyus\Downloads\data3a\validation\04-severe\images - 2022-12-12T151418.948.jpeg,severe,validation,610e9f0bd80a3c7e0fcf2f50dc577b30
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0075.JPEG,moderate,training,54d2e61255e9726f32272d10664a4a4d
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0047.JPEG,minor,validation,d0e62c88036f7d441c5161a8d0a18be7
+C:\Users\piyus\Downloads\data3a\training\02-minor\0103.JPEG,minor,training,f42b6732ff515064944efe8d0cc2aed7
+C:\Users\piyus\Downloads\data3a\training\02-minor\0035.jpeg,minor,training,e09eb6b54ac3d78c4c5da6e2bb47a3b0
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (38).jpeg,minor,training,12e20a98058a146a7e9a4a9dcbda809c
+C:\Users\piyus\Downloads\data3a\training\02-minor\0092.JPEG,minor,training,0caad6fd082faa8f6feb326d538c6e02
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0797.JPEG,no damage,training,b36b2e3ccc298156d2a04d62ce3c32da
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0053.JPEG,moderate,training,d6f1eb5708b84b321f34c9364fe94714
+C:\Users\piyus\Downloads\data3a\training\02-minor\images - 2022-12-12T151413.100.jpeg,minor,training,571f1891de148c0c9bfc3f6c9b039dff
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0309.jpg,no damage,training,13583fd71043b725f21650c5b9472d98
+C:\Users\piyus\Downloads\data3a\training\04-severe\0345.JPEG,severe,training,0abb8ea1d56fb46f352a640726820cc4
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0e780a7b917f4ed4ba5d5f4dfd9907d4_thb.jpg,moderate,validation,5e37ec1a66edef3da12e33d1415812c5
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0099.JPEG,moderate,training,d299f11b48a3fd2a844cb7ed6864602f
+C:\Users\piyus\Downloads\data3a\training\04-severe\0226.JPEG,severe,training,83d981642f32e1d7305d738ba9b02e02
+C:\Users\piyus\Downloads\data3a\training\02-minor\0072.JPEG,minor,training,a2cbe739e62155efe9783f9692feca3b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0887.JPEG,no damage,training,cfbf148841ebc8aec266d6504375030a
+C:\Users\piyus\Downloads\data3a\training\04-severe\0037.JPEG,severe,training,72bdc3a9988141a79ab6fc2d937ee8fe
+C:\Users\piyus\Downloads\data3a\training\04-severe\0077.JPEG,severe,training,9cc5ee85045d9515a09e8873e68709bf
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0267.jpeg,moderate,training,9955375399ae7343f226052fedb4c1a5
+C:\Users\piyus\Downloads\data3a\training\02-minor\0194.JPEG,minor,training,139010d90a767896c0398f1951b73fc1
+C:\Users\piyus\Downloads\data3a\training\04-severe\images (86).jpeg,severe,training,609a5507aac3546f94e275036e76869e
+C:\Users\piyus\Downloads\data3a\training\02-minor\0269.JPEG,minor,training,e2fa30bd10f32e6f9041dcc5bcded5e9
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0622.jpg,no damage,training,bdd9c7811f9814f68d94c70a19292719
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0304.JPEG,moderate,training,13a58d5a4bbf93f4e91e03951d5992d9
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (97).jpeg,minor,training,c6960b6a712ac4407d0b7fcd2ea67a38
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0818.JPEG,no damage,training,81fc255839dcc2388893f5f6e89f5a04
+C:\Users\piyus\Downloads\data3a\training\04-severe\0260.JPEG,severe,training,6de5be3098ae77f13b546b99f31c5766
+C:\Users\piyus\Downloads\data3a\training\04-severe\images (24).jpeg,severe,training,61827fa8b6bb0984915d5afc31f9588b
+C:\Users\piyus\Downloads\data3a\training\02-minor\download (30).jpeg,minor,training,7b3c04b6896a7a96c090afdd4fa37052
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images - 2022-12-12T151420.761.jpeg,moderate,training,f03783eeaa2bbf023fdd58b0f4788a45
+C:\Users\piyus\Downloads\data3a\training\02-minor\0014.JPEG,minor,training,1cb980bc64beb03a9e2b786668f10065
+C:\Users\piyus\Downloads\data3a\training\04-severe\0046.JPEG,severe,training,9c177ba2e83107ea605c86c99cf1fbcc
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0286.JPEG,moderate,training,553301e27ce50bd776f88269fa7dba29
+C:\Users\piyus\Downloads\data3a\training\03-moderate\download (11).jpeg,moderate,training,27227da6e25ffa15edc9291e464a634b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0811.JPEG,no damage,training,815f48868a3f94d71fcf11b26606d538
+C:\Users\piyus\Downloads\data3a\training\04-severe\images - 2022-12-13T215956.652.jpeg,severe,training,40f8238e965078a15b59293b46efc151
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0759.jpg,no damage,training,75ed645664db1248b8f974118a25eb60
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0208.JPEG,moderate,training,fa0eb8658ccd46a374c5fd524063781b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0906.JPEG,no damage,training,2b277c0aed2eb1e65239f2e5688659d4
+C:\Users\piyus\Downloads\data3a\training\04-severe\images (32).jpeg,severe,training,842083b938e1e2e07385eb6131fa57d9
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0187.JPEG,moderate,training,365e06edfb4996441844e2f36bcd8f2d
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0031.JPEG,moderate,validation,0ed41e23d48bfe8e47e3dbb417df5a70
+C:\Users\piyus\Downloads\data3a\validation\02-minor\images (74).jpeg,minor,validation,425642d5574f526a4fda1b7e1094fc74
+C:\Users\piyus\Downloads\data3a\training\04-severe\images (23).jpeg,severe,training,e4c1d728b8e8c100707a28dacae6b832
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0659.jpg,no damage,training,f74f83ee562310baca350fb1d2228f08
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0636.jpg,no damage,training,b2bf9e9e230d8a6324f60cacd81299f0
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0754.jpg,no damage,training,5aaf717af33776d4c7cb60500cd8d87c
+C:\Users\piyus\Downloads\data3a\validation\02-minor\images (43).jpeg,minor,validation,258511b642ddcdcfd3d3fac6dcd21f89
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (35).jpeg,minor,training,7efd4635647ecfa269db0381085d62b6
+C:\Users\piyus\Downloads\data3a\training\04-severe\0176.JPEG,severe,training,3d15f6d033b826f3089142904ccaa409
+C:\Users\piyus\Downloads\data3a\training\02-minor\images - 2022-12-12T151416.541.jpeg,minor,training,69c84d0368e2df17a431b9432bcd900d
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0040.JPEG,minor,validation,3d007448c57ef3e25be2a77919f75eee
+C:\Users\piyus\Downloads\data3a\training\02-minor\0171.JPEG,minor,training,877bc973bc600fceb92d6006469e7a05
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (78).jpeg,moderate,training,c43afda90f4560e8d5ade7f7a0bb7648
+C:\Users\piyus\Downloads\data3a\training\02-minor\0247.JPEG,minor,training,6c3c9a25694ce35d2865aa65d06feeac
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0689.jpg,no damage,training,4b5193917f8012d59b65c4b8637490e6
+C:\Users\piyus\Downloads\data3a\training\04-severe\0074.JPEG,severe,training,a742f78de236cb9f9f5a4a56689a37b2
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0115.JPEG,moderate,training,93a6ae53159f51cd95f2e56ab6c7caac
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (29).jpeg,moderate,training,e4545744b785d7765f62089687cd39a4
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0183.JPEG,moderate,training,ba97fe88b20a972f33009703a841557b
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0017.JPEG,moderate,validation,68c9757c3c263a22593d3e7d6bb01f8c
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0549.jpg,no damage,training,5180cc6f5b96aaa3f2331ea0c43cb644
+C:\Users\piyus\Downloads\data3a\training\04-severe\0354.JPEG,severe,training,f1bf482109084e7e3730410225c5beec
+C:\Users\piyus\Downloads\data3a\training\04-severe\download (13).jpeg,severe,training,c345db1be7ddc35725596685c1ae5476
+C:\Users\piyus\Downloads\data3a\training\02-minor\0151.JPEG,minor,training,fc4f2019c3cd7e7e34f29b554808c40d
+C:\Users\piyus\Downloads\data3a\training\04-severe\0114.JPEG,severe,training,291de178e242fff8a10cb6a681ce372b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0581.jpg,no damage,training,7eb6f375694846b996b3b4aaba4b580e
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0172.jpg,no damage,validation,e659164eac02fdfa1570bde31c80e0ed
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0245.jpg,no damage,training,243a99ffdc3b39cc30bb6be204b852d1
+C:\Users\piyus\Downloads\data3a\training\02-minor\0258.JPEG,minor,training,95b1317008ee8f77ee8b9622178e06bb
+C:\Users\piyus\Downloads\data3a\training\02-minor\download (24).jpeg,minor,training,4452f924c4c5a661fe941768796fc9fa
+C:\Users\piyus\Downloads\data3a\training\04-severe\download (14).jpeg,severe,training,911d421b260100a71f80063b21b8c637
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0593.jpg,no damage,training,c2bdba706f0eb5274f9952907553e92d
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0014.JPEG,minor,validation,a679cf4565c49024d9484c6609148f3e
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0867.JPEG,no damage,training,d8b6f2cbaab3f4e15f5b5703c9e5d179
+C:\Users\piyus\Downloads\data3a\training\02-minor\images - 2022-12-12T151413.771.jpeg,minor,training,f58471485ce1aac4491398c0e50c1f4a
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0647.jpg,no damage,training,bc2c866fc97d5fc791c132cfcf022af4
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (13).jpeg,minor,training,b16f348a638846de6d750277515eb759
+C:\Users\piyus\Downloads\data3a\training\02-minor\0123.JPEG,minor,training,6f869763130a5c3cd1893dd626549c85
+C:\Users\piyus\Downloads\data3a\training\04-severe\0353.JPEG,severe,training,c4029595a52f6cdaeb25caa483dc83ee
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0606.jpg,no damage,training,35ee4a253bd92696d74ad30e6460cf86
+C:\Users\piyus\Downloads\data3a\training\04-severe\0363.JPEG,severe,training,ca59090bdc29b1e2df1dd38fef24ce16
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0787.jpg,no damage,training,a2093796c07d216170be49cb0b12ed2b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0876.JPEG,no damage,training,c76bc2413255baa2b1888c279072a599
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0191.jpg,no damage,validation,04b92e916ce7b2d4b25403ccab1c2f6d
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0747.jpg,no damage,training,041f0840da2d7cf8bbb9b0179df3b30b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0913.JPEG,no damage,training,d3dc73930dfeaba222233ebe0a602ff2
+C:\Users\piyus\Downloads\data3a\training\02-minor\0050.JPEG,minor,training,af0a14d113b96fa486babcb43fc04814
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0279.JPEG,moderate,training,c77ad2d8712abf40fb5dd33528b092f6
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0025.JPEG,moderate,training,96285067ab8443efec840048374c1ff2
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0175.jpg,no damage,validation,b07947a38fc4c921d21455d93e91ed21
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0052.JPEG,moderate,training,c875dabcd40bdde058690fe2ee8d8048
+C:\Users\piyus\Downloads\data3a\validation\04-severe\0054.JPEG,severe,validation,4a04195289164b2a8fe62da8738f6d1a
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0275.JPEG,moderate,training,a9cceadea285dfe938f96e06a0629a27
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0022.JPEG,moderate,validation,532049c070c574b4d9022924061ab916
+C:\Users\piyus\Downloads\data3a\training\04-severe\0124.JPEG,severe,training,555665088679f0f4529e435253cf77d5
+C:\Users\piyus\Downloads\data3a\training\02-minor\download (29).jpeg,minor,training,336966d57e536bbeb15971e649c3c0d2
+C:\Users\piyus\Downloads\data3a\training\02-minor\0132.JPEG,minor,training,47bb79bfaf80d5df5c2e5d7b303b144f
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (114).jpeg,moderate,training,0ea0b382f34213b6811dc5ede846695b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0680.jpg,no damage,training,3df77bdb195d8ee134a0122fcedb1f7b
+C:\Users\piyus\Downloads\data3a\training\04-severe\0356.JPEG,severe,training,2d2c605ee27585347beabce0553c9dd7
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0695.jpg,no damage,training,44bbe3a08ee7b3b4fd5e501860fce769
+C:\Users\piyus\Downloads\data3a\training\02-minor\0241.JPEG,minor,training,381cf2a5cae88c5b775eda991187c3bb
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0642.jpg,no damage,training,58efcb05ef8800ead2e5998200dc206c
+C:\Users\piyus\Downloads\data3a\training\04-severe\0031.JPEG,severe,training,a951c37e0f8da25851a3ea23b4ee69ca
+C:\Users\piyus\Downloads\data3a\training\04-severe\0322.JPEG,severe,training,d4730fc3dd3a5a57f320833f37d28a61
+C:\Users\piyus\Downloads\data3a\training\04-severe\0113.JPEG,severe,training,dd641f6c6a7b45b0070e2af645739aea
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0009.jpeg,minor,validation,dc83f26e22ae03aff454116e27ade965
+C:\Users\piyus\Downloads\data3a\training\02-minor\0055.JPEG,minor,training,2f8b8e5a94be13cd41a0bf4612104aad
+C:\Users\piyus\Downloads\data3a\training\02-minor\0249.JPEG,minor,training,44266a25c494eb002eac109a5e034ef9
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (88).jpeg,minor,training,04b6201f694d9378135b0c93bb21f803
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0012.JPEG,moderate,training,4dec348dfed55eacd3a0af32919d0812
+C:\Users\piyus\Downloads\data3a\validation\04-severe\0025.JPEG,severe,validation,3d35b5f8d56eb7bdda6893b5d8dd2f04
+C:\Users\piyus\Downloads\data3a\validation\04-severe\0066.JPEG,severe,validation,dd2223d1dbfdc637bbcd74d1d60fd7e8
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (57).jpeg,minor,training,3e6f580d89e83fd4ff5e2399a895d189
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (19).jpeg,minor,training,17e72f0b10b8b36f1dc51c2ae708d9ec
+C:\Users\piyus\Downloads\data3a\validation\02-minor\images - 2022-12-13T213955.048.jpeg,minor,validation,356ba8c6b1cfb0bce1482b03862d3ff9
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0019.JPEG,moderate,training,7e17be22a91d65eba06330553980c9de
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0708.jpg,no damage,training,6d8ba6af227dc64eba9de68522ca3a35
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (2).jpeg,moderate,training,4034fbe978f27ceea6f99a64bc456e6c
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0051.JPEG,moderate,validation,ea5d58715de82705459e0453409d6743
+C:\Users\piyus\Downloads\data3a\training\04-severe\0216.JPEG,severe,training,0d224f8ac8978b6c5de1f60576ef3d2e
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0178.jpg,no damage,validation,2642e17de0f9af17593aa46e0bf8e78a
+C:\Users\piyus\Downloads\data3a\training\02-minor\download (8).jpeg,minor,training,43357f8f17f5136ebb9705e9037f77ca
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0560.jpg,no damage,training,c09760011e6aee4aa885777cb7e34001
+C:\Users\piyus\Downloads\data3a\training\02-minor\download (34).jpeg,minor,training,20f8649d8dfa58c63d96ae73a46247c7
+C:\Users\piyus\Downloads\data3a\training\02-minor\0022.JPEG,minor,training,8e57a83d9cf0819ea8474cda7cd14c71
+C:\Users\piyus\Downloads\data3a\training\04-severe\0082.JPEG,severe,training,e90d16c39c372308c95a741f5d9653e0
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0109.JPEG,moderate,training,e5fc6a7ff79a90cd4a36fce573bea570
+C:\Users\piyus\Downloads\data3a\training\04-severe\0349.JPEG,severe,training,783cf64551f483e404491ab09666a29e
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0692.jpg,no damage,training,694b69609e13d0c327fa706d2e8f379b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0904.JPEG,no damage,training,8bd327b019bbda0b882cdf85c4faf6c1
+C:\Users\piyus\Downloads\data3a\training\02-minor\0192.JPEG,minor,training,81b95cecd8a0fdf8107586a72ccf183e
+C:\Users\piyus\Downloads\data3a\training\04-severe\0155.JPEG,severe,training,2da572cdc618e4aa1acec9bb6699f804
+C:\Users\piyus\Downloads\data3a\training\04-severe\0163.JPEG,severe,training,18b24aca23e0845f4f299463a7db4e95
+C:\Users\piyus\Downloads\data3a\validation\04-severe\22902b00ea70402fab96a350f87cf944_thb.jpg,severe,validation,23a35135a69b57136887323f70b814d0
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0578.jpg,no damage,training,0bb6eb670db0bdcd007034e9c67ab2a0
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0288.JPEG,moderate,training,b700be02844bbac066cac99a99e80187
+C:\Users\piyus\Downloads\data3a\training\02-minor\0081.JPEG,minor,training,ab87f8b96831bdae5fd631277a0724eb
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (17).jpeg,minor,training,c18b1c2e525c5006eba6944d8275a3a6
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0042.JPEG,moderate,training,988330682399216669fb2f384e4f4622
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0278.jpg,no damage,training,81e54530000d4a0aa916f6344b63498a
+C:\Users\piyus\Downloads\data3a\validation\04-severe\6d36ca8f8e5142b999d24142028c8a3a_thb.jpg,severe,validation,f4356bc3001669ae2b67839d07a3cd06
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (24).jpeg,moderate,training,bc92f25fd9971178f72791517349642f
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0205.JPEG,no damage,validation,5fd82763341138da85f578f272f855ee
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0190.JPEG,moderate,training,aed0fc64dbd4de2b5a989658880f79e2
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0856.JPEG,no damage,training,a374abee0af825a1058a34046128313f
+C:\Users\piyus\Downloads\data3a\training\04-severe\0224.JPEG,severe,training,6c019e3e4e17d0f92344091842dfe47c
+C:\Users\piyus\Downloads\data3a\training\02-minor\download.jpeg,minor,training,32c1e665dc4fd3811b179d9d7b2024b0
+C:\Users\piyus\Downloads\data3a\training\02-minor\2fd5a7d45a7d4bce8c15f2f6c89a0494_thb.jpg,minor,training,a55ad93d260fdf21b2e4c8ad3b30ec28
+C:\Users\piyus\Downloads\data3a\training\04-severe\0344.JPEG,severe,training,f326e38f1af6201e405ad6a8ee7c0f14
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (55).jpeg,minor,training,9ec8a5a00a45f989e618e0a99ca20a12
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0185.jpg,no damage,validation,0e32ebfec4973ece8f62f65a87b5edbb
+C:\Users\piyus\Downloads\data3a\training\02-minor\0263.JPEG,minor,training,e4cf4baacb3de4808914488a4e96985b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0586.jpg,no damage,training,b2af77e367fd7e820f0f7a8e8a4ef79a
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (9).jpeg,moderate,training,3651d9ca6813a8203bf9f8c398c37295
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0013.JPEG,minor,validation,c6c968ae520f0f7901079b67bcbcf918
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0201.JPEG,no damage,validation,91343d1d30c8569432d1ecfd1c1ab3a7
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0282.jpg,no damage,training,8fef39cc70431762cb0379f82d624a89
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0760.jpg,no damage,training,6a40b95a8133616e631117fd72bee849
+C:\Users\piyus\Downloads\data3a\validation\04-severe\0056.JPEG,severe,validation,77f8b5d59616e7c7d0788a267914132e
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0192.jpg,no damage,validation,73432efd41c7e8904211a9878dab1379
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0789.jpg,no damage,training,6ee9b07f35639f7252cde9e5a2b26dbb
+C:\Users\piyus\Downloads\data3a\training\04-severe\0147.JPEG,severe,training,9b713a8609e32a1f188734b4e42ac75d
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (43).jpeg,minor,training,9ffe8baa9cf621d504b502254ee0b772
+C:\Users\piyus\Downloads\data3a\training\02-minor\0208.JPEG,minor,training,de4c78aac1722b0f5c9fbac83ccb3805
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0195.jpg,no damage,validation,1b54af04e14fbfb6ff0750d178866877
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0885.JPEG,no damage,training,501328a51963db6659e5ed139a32e49d
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0663.jpg,no damage,training,7cbd57db432b6797dd38b893434e5722
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0599.jpg,no damage,training,78e4de7c0c53be7d4d20e68080acd934
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0196.jpg,no damage,validation,08538cc42e017abe3fc51308c5db3f65
+C:\Users\piyus\Downloads\data3a\training\04-severe\images - 2022-12-13T215956.808.jpeg,severe,training,ddd561b5aba076847e0c32aa32bd8f03
+C:\Users\piyus\Downloads\data3a\training\02-minor\0136.JPEG,minor,training,af10efe32149334fa44c13f595173333
+C:\Users\piyus\Downloads\data3a\training\02-minor\0168.JPEG,minor,training,ff08c81e0a02f389ec1af229eaa9cb2a
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0076.JPEG,moderate,training,f68a7ce815ed3c83475ac16671bf5b63
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0830.JPEG,no damage,training,a832d9347ab5353b032aab6546744f13
+C:\Users\piyus\Downloads\data3a\training\04-severe\0335.JPEG,severe,training,e0f17d159fba6fb15fba4bc351c9f441
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0597.jpg,no damage,training,5a4a65497e70dbfd90aeb885f9eabc86
+C:\Users\piyus\Downloads\data3a\training\02-minor\0053.JPEG,minor,training,4044f463d3c705df38960b4c3880d101
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0047.JPEG,moderate,validation,b7198c6050282caa3ced6f90d555f099
+C:\Users\piyus\Downloads\data3a\training\04-severe\0013.JPEG,severe,training,be0cdeb776e90fbc5706048ff6464bd0
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0153.jpg,no damage,validation,297157d2a372478a7e04037e8639745f
+C:\Users\piyus\Downloads\data3a\training\04-severe\0327.JPEG,severe,training,60ef81e0759db30d2c0700501ab64637
+C:\Users\piyus\Downloads\data3a\training\02-minor\0049.JPEG,minor,training,7a268ff932528185ad64a8d842313dd5
+C:\Users\piyus\Downloads\data3a\training\03-moderate\d5b47650-0a70-46b0-95d8-2dd27de62574.jpeg,moderate,training,6a899df4ced115a46be2f589204934a2
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0608.jpg,no damage,training,ee23cf1c65ba96ae9a5726751e1189a7
+C:\Users\piyus\Downloads\data3a\training\04-severe\0188.JPEG,severe,training,844df385d4bdecf71946530c18a9cbdf
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (6).jpeg,moderate,training,79b39618c07b4f9b8b497b4c18b5bc8e
+C:\Users\piyus\Downloads\data3a\validation\04-severe\0010.jpeg,severe,validation,fce5892206a2da7f2846ed7aa2701b38
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0270.JPEG,moderate,training,6c632ac1d5b6a8ae97260243c730aff5
+C:\Users\piyus\Downloads\data3a\validation\04-severe\46ba5d744b2d4ce9ac2192cbc340cf56_thb.jpg,severe,validation,b29b7c8c67d66073879331d52c79a791
+C:\Users\piyus\Downloads\data3a\training\04-severe\0315.JPEG,severe,training,14dde5e669338f153ffbdff8059776b9
+C:\Users\piyus\Downloads\data3a\training\04-severe\0257.JPEG,severe,training,c764a7b438e21e544c4f4dec28bf5a3a
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (51).jpeg,moderate,training,5c35ce20db0a714a8c48615b89996e06
+C:\Users\piyus\Downloads\data3a\training\04-severe\0170.JPEG,severe,training,4c26d6c1b2e899bc9f28c35a6fde09a1
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0225.JPEG,moderate,training,eb65ec7557033ceef0f0da6a52472204
+C:\Users\piyus\Downloads\data3a\training\02-minor\0d8d5b6bf50a4e7f9b63d83f3a254b55_thb.jpg,minor,training,c6902b3738dd97b4f80e675ab2bda6b4
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0281.JPEG,moderate,training,b29aea2b851ce6fa329dc2d9d3bce682
+C:\Users\piyus\Downloads\data3a\training\04-severe\0133.JPEG,severe,training,73f456f3346e270947bfc12c04e3dbce
+C:\Users\piyus\Downloads\data3a\training\04-severe\0233.JPEG,severe,training,8853b10088d5dd62f13416fabee62285
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0013.JPEG,moderate,training,fd8bcd50610d55e34e20fbcb8ae5d75b
+C:\Users\piyus\Downloads\data3a\validation\02-minor\0018.JPEG,minor,validation,50632000d4b21470fd4b044155df0f7c
+C:\Users\piyus\Downloads\data3a\validation\04-severe\0053.JPEG,severe,validation,a7454f03c46a72c13b994555aa54fd08
+C:\Users\piyus\Downloads\data3a\training\02-minor\0218.JPEG,minor,training,0242440cef9199ac11919804b3cc32b2
+C:\Users\piyus\Downloads\data3a\training\04-severe\0261.JPEG,severe,training,5705d5e260b0a4e5963bcc7aa0dd8257
+C:\Users\piyus\Downloads\data3a\training\02-minor\images (18).jpeg,minor,training,1ca21981eebd2239f5819add28d38c74
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0862.JPEG,no damage,training,fe8245b75d4e82e0401f5a9219c2c583
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0726.jpg,no damage,training,ad1cf0a56da71bc2edbf2b92a578bab5
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images - 2022-12-12T151420.112.jpeg,moderate,training,5bdcb13b2fb3edcb3c37decc578e5af8
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (69).jpeg,moderate,training,7a99ecd35c122d75c58d65da5bdb2602
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (53).jpeg,moderate,training,04f57409d83e4bbc28c5aa6185cd4f82
+C:\Users\piyus\Downloads\data3a\validation\02-minor\images - 2022-12-12T151419.502.jpeg,minor,validation,edf6abc4af27e3db441844644c508e04
+C:\Users\piyus\Downloads\data3a\training\02-minor\0107.JPEG,minor,training,47e74a5c7d193c8823b5396aaa6a5615
+C:\Users\piyus\Downloads\data3a\training\04-severe\0191.JPEG,severe,training,39b6f9b6f25e953443a265362a1274d9
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0033.JPEG,moderate,validation,e4fb9266eb243a1c7effe143efcec31c
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0096.JPEG,moderate,training,2d2cd4d9b7bf4138d4ccf51af63da145
+C:\Users\piyus\Downloads\data3a\training\04-severe\0360.JPEG,severe,training,6714a521e5c408db06172c050db48d13
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0768.jpg,no damage,training,58f484e622fe93ce8e3e152c2dd68a7b
+C:\Users\piyus\Downloads\data3a\training\02-minor\0088.JPEG,minor,training,0cce75e4f1843fddb0930efd5238a84e
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0255.jpg,no damage,training,4559157bf4fad950198e7c7876877e41
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0761.jpg,no damage,training,5d1bca13ab30307f2534aa95bfc756c2
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0901.JPEG,no damage,training,b1587b7a0a990d753f87d2267673abf7
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (40).jpeg,moderate,training,1b23594417b221ec15781c137206c213
+C:\Users\piyus\Downloads\data3a\training\02-minor\0189.JPEG,minor,training,be33d533e131d4e1f9ae204f143c1dff
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0795.JPEG,no damage,training,f5ad39e427b05154e2e2dfe526fb73e9
+C:\Users\piyus\Downloads\data3a\training\04-severe\0012.JPEG,severe,training,0139f0bc2ff590040efb38eb436b614d
+C:\Users\piyus\Downloads\data3a\training\04-severe\0300.JPEG,severe,training,868b040a8d0ad2229baa6d8e080e3707
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0090.JPEG,moderate,training,4599dcbd744b841c5e42f66b4a14422b
+C:\Users\piyus\Downloads\data3a\training\02-minor\download (10).jpeg,minor,training,318ac33f90dc842c68046a731357bc68
+C:\Users\piyus\Downloads\data3a\training\04-severe\0017.JPEG,severe,training,eae5466ad138572d86d1ed51c3004d37
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (98).jpeg,moderate,training,b8efe935817ac57c08c6ac7dc0d66074
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (55).jpeg,moderate,training,dd869115b3a0735abf86c5f0b283b428
+C:\Users\piyus\Downloads\data3a\training\04-severe\0007.JPEG,severe,training,8f562ed8dadb5d80e6461e0d1f8001ce
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0188.jpg,no damage,validation,e8b7c5a1340c648e4b19035df2f39c08
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0100.JPEG,moderate,training,d972c5efcf23e441c8f593308f046e18
+C:\Users\piyus\Downloads\data3a\training\04-severe\0115.JPEG,severe,training,035193f3f662e005482a3d60f58c5e20
+C:\Users\piyus\Downloads\data3a\training\04-severe\0039.JPEG,severe,training,a2d42a7838b1b7ccad36a080916bae73
+C:\Users\piyus\Downloads\data3a\training\02-minor\0270.jpeg,minor,training,9ea14dc3ca9a205a82407858fce9fd51
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0250.jpg,no damage,training,c575b17ddc172c11074eea767d0238d3
+C:\Users\piyus\Downloads\data3a\validation\04-severe\images (44).jpeg,severe,validation,bea9eaf6a8002103923fa631cdb6f767
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0235.JPEG,moderate,training,8473d4662d0e6392f6108c594dd2dee8
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0069.JPEG,moderate,training,c697079b86227a7fb1e386a53b410a3e
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0209.JPEG,no damage,validation,c1c35da2335627238fc271b24d5aa662
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (36).jpeg,moderate,training,2d0ad03d5e441235208e34c772e43643
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0177.JPEG,moderate,training,f20cbae3feb75b2c61af923c472b20fb
+C:\Users\piyus\Downloads\data3a\training\04-severe\0318.JPEG,severe,training,9413bdf7bfd9e0f9660344e8aa4d7258
+C:\Users\piyus\Downloads\data3a\training\04-severe\0040.JPEG,severe,training,226454ebaf32094d89df85c7c82e2f15
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0057.JPEG,moderate,training,65b52a4251138c4547f376e9ec06a90b
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0767.jpg,no damage,training,dbbc7b2b8869f0759e63480c786f0f7e
+C:\Users\piyus\Downloads\data3a\training\03-moderate\images (107).jpeg,moderate,training,4420c67606365544195bb2621f0d93e1
+C:\Users\piyus\Downloads\data3a\training\02-minor\0051.JPEG,minor,training,6cf78761df3be34ac2b8ee9d1a93e8aa
+C:\Users\piyus\Downloads\data3a\training\04-severe\0317.JPEG,severe,training,76b06692f84a7dbc4d322cdaa8cca76d
+C:\Users\piyus\Downloads\data3a\training\04-severe\images - 2022-12-13T215957.811.jpeg,severe,training,703714e26c1910a326cccf24756d4c50
+C:\Users\piyus\Downloads\data3a\training\04-severe\0325.JPEG,severe,training,72c19785b3c3d08a002ee914187c917f
+C:\Users\piyus\Downloads\data3a\training\04-severe\0294.JPEG,severe,training,9d4899ce370f558be3877ab73dcdb37a
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0567.jpg,no damage,training,ccd62caff4d573928bbed8d466f874c6
+C:\Users\piyus\Downloads\data3a\validation\02-minor\images (33).jpeg,minor,validation,c5ff902dd4fd4c2b3576dfd20036eeea
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0748.jpg,no damage,training,351b3e26e9cac157005ec99bfb3212e8
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0192.JPEG,moderate,training,825864600144a743869149a199bdafab
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0035.JPEG,moderate,training,e9eba5d714bdcb1cf150bc42b5982520
+C:\Users\piyus\Downloads\data3a\training\04-severe\0038.JPEG,severe,training,8b77c923a1c5a4562ab9c0f7bb2b5932
+C:\Users\piyus\Downloads\data3a\training\04-severe\0160.JPEG,severe,training,c2e8ad7a947a69dc48a3471330169eba
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0151.JPEG,moderate,training,34bb535134eab66816bf0c6e4b90e74e
+C:\Users\piyus\Downloads\data3a\training\02-minor\images - 2022-12-12T151420.569.jpeg,minor,training,23ddf2b88d66c0ea63c718fe2a781b89
+C:\Users\piyus\Downloads\data3a\training\04-severe\images (97).jpeg,severe,training,d9fce5895ca67c80c924c268db26bd3e
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0251.jpg,no damage,training,5086148d31561ec99a1dbedaff8ded82
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0620.jpg,no damage,training,7a5db84df963ea4f20e8ebe1f1e4cde3
+C:\Users\piyus\Downloads\data3a\training\01-no damage\0611.jpg,no damage,training,e943eac6ec13c1700c8110a24b51ad6a
+C:\Users\piyus\Downloads\data3a\training\04-severe\0223.JPEG,severe,training,cd3a69391366965625568abc2c976069
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0039.JPEG,moderate,validation,aa21366e746b3d732e2186fc364df17f
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0144.JPEG,moderate,training,c5e4bc254877a4ef0c8b99cd35032380
+C:\Users\piyus\Downloads\data3a\training\02-minor\0176.JPEG,minor,training,be721e0e5d3b2797df43870f7399bfbc
+C:\Users\piyus\Downloads\data3a\training\02-minor\0021.JPEG,minor,training,cf49ee9a162fbc61366d9427cf8cafdd
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0037.JPEG,moderate,training,0e51ddbbbf6d942674a6921665ee2765
+C:\Users\piyus\Downloads\data3a\training\02-minor\0059.JPEG,minor,training,cc6064e79d3ba87af101b336ab0f2bb4
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0181.JPEG,moderate,training,b27f390111eb2ce97da81623070bfcc1
+C:\Users\piyus\Downloads\data3a\validation\03-moderate\0009.JPEG,moderate,validation,e1e810386a5d3a47a33950ec03615051
+C:\Users\piyus\Downloads\data3a\validation\04-severe\0030.JPEG,severe,validation,2f8e03012409646c80ce2c20ef035233
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0039.JPEG,moderate,training,0145e96cb3dc0fb24fb97bbbfacf7f98
+C:\Users\piyus\Downloads\data3a\training\03-moderate\0186.JPEG,moderate,training,8985e5b0407946c9772f4757022a1d6f
+C:\Users\piyus\Downloads\data3a\validation\01-no damage\0165.jpg,no damage,validation,0e046ecb79c658104758873a0af450b9
