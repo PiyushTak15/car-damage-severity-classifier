@@ -27,6 +27,18 @@ NEXT_STEP = {
 
 st.set_page_config(page_title="Car damage severity", page_icon="🚗")
 
+# title at the top and footer at the bottom right
+st.markdown("""
+<style>
+h1 {color: #4cc9f0;}
+.top {text-align: center; letter-spacing: 4px; text-transform: uppercase;
+      color: #4cc9f0; border-bottom: 1px solid #4cc9f0; padding-bottom: 6px;}
+.footer {position: fixed; right: 20px; bottom: 10px; color: gray; z-index: 100;}
+</style>
+<div class="top">CNN Project</div>
+<div class="footer">By Piyush Tak</div>
+""", unsafe_allow_html=True)
+
 
 @st.cache_resource
 def load_model(path):
