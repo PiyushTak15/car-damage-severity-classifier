@@ -47,12 +47,11 @@ def load_model(path):
     return tf.keras.models.load_model(path)
 
 
-def prepare(img, model_name):
+def prepare(img):
+    """Same steps as training: RGB, 224x224, MobileNetV2 scaling (both models)."""
     img = ImageOps.exif_transpose(img).convert("RGB")
     img = img.resize(IMG_SIZE, Image.NEAREST)
     x = np.asarray(img, dtype="float32")[np.newaxis, ...]
-    if model_name == "CNN from scratch":
-        return x / 255.0
     return preprocess_input(x)
 
 
@@ -90,7 +89,7 @@ else:
     photo = Image.open(uploaded)
 
     with st.spinner("Checking the photo..."):
-        probs = load_model(model_file).predict(prepare(photo, model_name), verbose=0)[0]
+        probs = load_model(model_file).predict(prepare(photo), verbose=0)[0]
 
     label = CLASSES[int(np.argmax(probs))]
     confidence = float(np.max(probs))
