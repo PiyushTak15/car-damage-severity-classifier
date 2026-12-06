@@ -1,6 +1,7 @@
 import os
 
 import numpy as np
+import pandas as pd
 import streamlit as st
 import tensorflow as tf
 from PIL import Image, ImageOps
@@ -27,12 +28,13 @@ NEXT_STEP = {
 
 st.set_page_config(page_title="Car damage severity", page_icon="🚗")
 
-# title at the top and footer at the bottom right
+# big title at the top, smaller subtitle, footer at the bottom right
 st.markdown("""
 <style>
-h1 {color: #4cc9f0;}
-.top {text-align: center; letter-spacing: 4px; text-transform: uppercase;
-      color: #4cc9f0; border-bottom: 1px solid #4cc9f0; padding-bottom: 6px;}
+.top {text-align: center; font-size: 3rem; font-weight: 700; letter-spacing: 3px;
+      text-transform: uppercase; color: #4cc9f0; border-bottom: 1px solid #4cc9f0;
+      padding-bottom: 8px;}
+h1 {font-size: 1.8rem !important; text-align: center;}
 .footer {position: fixed; right: 20px; bottom: 10px; color: gray; z-index: 100;}
 </style>
 <div class="top">CNN Project</div>
@@ -68,7 +70,6 @@ with st.sidebar:
         "Fine-tuned MobileNetV2: on 324 photos it had never seen, it was exactly right "
         "67% of the time and right or one level off 96% of the time."
     )
-    st.warning("Demo only. Do not use it to decide real insurance claims.")
 
 # --- Main page ---
 st.title("Car damage severity")
@@ -87,7 +88,6 @@ if uploaded is None:
     st.info("Upload a JPG or PNG photo to see a prediction.")
 else:
     photo = Image.open(uploaded)
-    st.image(photo, caption="Your photo", width=420)
 
     with st.spinner("Checking the photo..."):
         probs = load_model(model_file).predict(prepare(photo, model_name), verbose=0)[0]
@@ -95,10 +95,12 @@ else:
     label = CLASSES[int(np.argmax(probs))]
     confidence = float(np.max(probs))
 
-    st.subheader(f"Prediction: {label} ({confidence:.0%})")
-    st.info(next_step(label, confidence))
+    left, right = st.columns(2)
+    left.image(photo, caption="Your photo", width=350)
+    with right:
+        st.metric("Prediction", label.title())
+        st.metric("Confidence", f"{confidence:.0%}")
+        st.info(next_step(label, confidence))
 
-    st.write("How likely each group is:")
-    for name, p in zip(CLASSES, probs):
-        st.write(f"{name}: {p:.1%}")
-        st.progress(float(p))
+    st.subheader("How likely each group is")
+    st.bar_chart(pd.DataFrame({"probability": probs}, index=CLASSES), color="#4cc9f0")
